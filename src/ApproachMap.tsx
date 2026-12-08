@@ -26,7 +26,7 @@ export default function ApproachMap(props: {
   filterDistance: number;
 }) {
   // temporary hack to work around the fact that I generated for a pre-release DDTPP.
-  const dttpCycleNumber = props.dttpCycleNumber == "261224" ? "261126" : props.dttpCycleNumber;
+  const dttpCycleNumber = props.dttpCycleNumber == "261224" ? "260806" : props.dttpCycleNumber;
   // vfrmap uses the full year in the cycle, so 20240711, therefore we
   // prefix a 20. Hopefully no one is using this in the year 3000 :)
   const tileUrl = useMemo(
